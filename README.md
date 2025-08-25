@@ -102,7 +102,7 @@ python -m pgzero main.py`
 
 * * * * *
 
-🔍 Checklist do Teste
+🔍 Checklist
 ---------------------
 
 -   Menu com **Start Game**, **Audio ON/OFF**, **Exit** ✅
